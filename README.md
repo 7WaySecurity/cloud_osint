@@ -429,6 +429,7 @@ curl -s "https://crt.sh/?q=%.example.com&output=json" | jq -r '.[].name_value' |
 - [DNSDumpster](https://dnsdumpster.com/) - Domain research tool for DNS recon and discovering hosts related to a target domain.
 - [osint.sh DNS History](https://osint.sh/dnshistory/) - Historical DNS record lookup to track infrastructure changes over time.
 - [osint.sh Subdomain Finder](https://osint.sh/subdomain/) - Subdomain enumeration through multiple data sources.
+- [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) - Free passive DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT posture lookup.
 - [SecurityTrails](https://securitytrails.com/) - Historical DNS data and domain intelligence with API access for automation.
 - [Spyse](https://spyse.com/tools/subdomain-finder) - Domain and subdomain enumeration with detailed DNS intelligence.
 - [Subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration tool using multiple online sources.
